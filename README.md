@@ -1,4 +1,4 @@
-# Polish vocabulary: Po polsku 2
+# Polish vocabulary: Po polsku 2 / Polish to English (Chinese)
 
 ## Import into Anki
 
